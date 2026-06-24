@@ -1,0 +1,117 @@
+/* The all html style */
+* {
+  margin: 0;
+  padding: 0;
+  color: #000;
+  box-sizing: border-box;
+}
+html {
+  background: url(../image/school.jpg) no-repeat center fixed;
+  background-size:cover;
+}
+/* header style */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+header nav {
+  margin-top: 10px;
+  margin-right: 20px;
+}
+
+/* form style */
+.form_contanier{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.form_contanier::after {
+  content: "";
+  height: 500px;
+  width: 300px;
+  margin: auto;
+  background: url(../image/school.jpg) no-repeat center fixed;
+  background-size: cover;
+  display: block;
+  filter: blur(10px);
+  -webkit-filter: blur(10px);
+}
+form{
+  margin-top: 20px;
+}
+.form_contant {
+  position: absolute;
+  z-index: 1;
+  height: 500px;
+  width: 300px;
+  left: 15%;
+  top: 5%;
+}
+form label,input{
+  animation: scaleUp 2s ease-in-out 0s;
+}
+.form_contanier img{
+  position: relative;
+  left: 50px;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+input{
+  padding: 0;
+  margin: 0;
+}
+form button:hover{
+  background-color: orange;
+  transition: .5s;
+}
+.form_contant button{
+  margin-top: 10px;
+  margin-left: 50px;
+  border-radius: 8px;
+}
+input {
+  display: block;
+  border-top: 1px;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  outline: none;
+}
+form button{
+  width: 100px;
+  background: #fff;
+  padding: 5px;
+}
+ button{
+  background-color:transparent;
+  border: none;
+  cursor: pointer;
+
+}
+@keyframes scaleUp {
+  0%{
+    width: 100px;
+  }
+  100%{
+    width: 170px;  
+  }
+}
+@media screen and (min-width: 780px) {
+  .form_contant img{
+    width: 200px;
+    height: 200px;
+    left: 20px;
+
+  }
+  nav{
+    font-size: 30px;
+  }
+  .form_contant {
+    left: 40%;
+    top: 2%;
+  }
+}

@@ -1,0 +1,308 @@
+/* The all html style */
+* {
+  margin: 0px;
+  padding: 0px;
+  color: #000;
+  box-sizing: border-box;
+}
+/* header style */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 15x;
+  background-color: orange;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  z-index: 1000; /* Ensures header stays above other content */
+}
+header .logo img {
+  max-width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+header nav {
+  margin-top: 10px;
+  margin-right: 20px;
+}
+.navbar {
+  position: relative;
+  display: inline-block;
+}
+
+.menu {
+  display: none; /* Hide by default */
+  position: absolute;
+  right: 20px;
+  background: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.menu li {
+  padding: 12px 16px;
+  list-style: none;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+}
+
+/* Show menu on hover */
+.list_bar:hover + .menu,
+.menu:hover {
+  display: block;
+}
+.menu li:hover {
+  width: 75%;
+  margin: auto;
+  border-bottom: 2px solid orange;
+}
+.list_bar {
+  font-size: 24px;
+  cursor: pointer;
+  padding: 10px;
+}
+/* Body content */
+.space {
+  margin-top: 50px;
+}
+.wellcome {
+  background: url(../image/school2.jpg) no-repeat
+    center scroll;
+  background-size: cover;
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.wellcome h2 {
+  margin: 10px;
+  color: #fff;
+}
+.wellcome img {
+  width: 300px;
+  height: 200px;
+}
+.Add_list {
+  top: -20px;
+  width: 70%;
+  height: 40px;
+  background-color: orange;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.Drop_menu {
+  position: relative;
+  width: 80%;
+  top: -20px;
+  margin: auto;
+}
+.Drop_menu * {
+  color: #fff;
+}
+.Add_list div {
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+.contanier a {
+  text-decoration: none;
+}
+.Add_menu {
+  display: none;
+  position: absolute;
+  top: 40px;
+  width: 40%;
+  height: 100px;
+  margin: auto;
+  left: 50%;
+  background-color: orange;
+  z-index: 1;
+  transition: 0.5s;
+}
+.contanier ul li {
+  margin-bottom: 10px;
+  padding-left: 10px;
+}
+.Add_list:hover + .Add_menu,
+.Add_menu:hover {
+  display: block;
+  transition: 0.5s;
+}
+.Add_menu li {
+  list-style: none;
+}
+.Add_menu li:hover {
+  width: 200px;
+  text-decoration: underline black;
+}
+.second_contanier {
+  background: url(../image/students.jpg) no-repeat center fixed;
+  background-size: cover;
+  width: 100%;
+  height: 400px;
+  display: flex;
+}
+.stu_type {
+  background-color: orange;
+  opacity: 0.8;
+  width: 80%;
+  height: 250px;
+  margin: auto;
+  padding-left: 30px;
+  padding-top: 30px;
+}
+.stu_type li {
+  list-style: none;
+  margin: 15px;
+  font-size: 24px;
+}
+.stu_type li:first-child {
+  border-bottom: 3px solid #fff;
+  width: 70%;
+}
+.stu_type li:hover {
+  color: #f9f9f9;
+  transition: 0.5s;
+  cursor: pointer;
+}
+.Third_contanier {
+  position: relative;
+  top: -75px;
+  background-color: #fff;
+  width: 80%;
+  height: fit-content;
+  margin: auto;
+  padding: 30px;
+}
+.Third_contanier h3 {
+  color: rgb(54, 42, 42);
+}
+.Third_contanier * {
+  margin-top: 25px;
+  color: rgb(88, 72, 72);
+}
+.Third_contanier button {
+  width: 100%;
+  background-color: orange;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 30px;
+  color: bisque;
+  border: none;
+
+}
+.Third_contanier button:hover {
+  background-color: gold;
+  color: gray;
+  transition: .5s;
+}
+.Forth_contanier{
+  background-color: orange;
+  max-width: 100%;
+  height: max-content;
+  margin-bottom: 10%;
+
+}
+.Forth_contanier div{
+  width: 80%;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 3px 3px 5px 3px #fff;
+  padding: 20px;
+}
+.Forth_contanier img{
+  position: relative;
+  top: -40px;
+  width: 90%;
+  height: 300px;
+}
+.Forth_contanier img:hover{
+  width: 100%;
+  transition: .5s;
+}
+
+.Forth_contanier h2 {
+  color: #fff;
+  margin-bottom: 30px;
+}
+.Forth_contanier h2:hover{
+  color: black;
+  transition: .5s;
+  cursor: pointer;
+}
+.Fifth_container{
+  height: 400px;
+  width: 90%;
+  background: url(../image/lab.jpg) no-repeat top 
+  fixed;
+  /* background-position:inherit; */
+  background-size: cover;
+}
+.Fifth_container:hover{
+  opacity: .6;
+  transition: 1s;
+}
+.Fifth_container div{
+  position: relative;
+  top: 90px;
+  background-color: #fff;
+  width: 350px;
+  height: 200px;
+  float: right;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.Fifth_container div h2{
+  color: orange;
+  font-size: 25px;
+}
+.Fifth_container div p{
+  color: darkgray;
+  padding: 30px;
+  padding-top: 0;
+}
+footer {
+	text-align: center;
+	padding: 1.5rem;
+	background-color: orange;
+	color: white;
+	margin-top: 2rem;
+	animation: fadeIn 1s ease-out 0.8s both;
+}
+.footer_div{
+	margin-top: 10px;
+	display: flex;
+  }
+  footer ul li{
+	list-style: none;
+  }
+@media screen and (min-width: 780px) {
+  header .logo img {
+    max-width: 100px;
+    height: 100px;
+  }
+  nav i {
+    font-size: 40px;
+  }
+  footer *{
+    margin: 0
+  }
+}

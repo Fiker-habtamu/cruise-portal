@@ -1,0 +1,261 @@
+:root {
+	--primary-color: #FF8C00;
+	--secondary-color: #FFA500;
+	--light-orange: #FFD699;
+	--dark-orange: #E67300;
+	--text-color: #333;
+	--light-bg: #FFF5E6;
+	--success-green: #4CAF50;
+	--warning-yellow: #FFC107;
+	--error-red: #F44336;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+	background-color: var(--light-bg);
+	color: var(--text-color);
+	line-height: 1.6;
+}
+
+header {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	padding: 15x;
+	background-color: orange;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+	z-index: 1000; /* Ensures header stays above other content */
+  }
+  header .logo img {
+	max-width: 50px;
+	height: 50px;
+	border-radius: 50%;
+  }
+  header nav {
+	margin-top: 10px;
+	margin-right: 20px;
+  }
+  .navbar {
+	position: relative;
+	display: inline-block;
+  }
+  .menu {
+	display: none; /* Hide by default */
+	position: absolute;
+	right: 20px;
+	background: #f9f9f9;
+	min-width: 160px;
+	box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+	z-index: 1;
+  }
+  
+  .menu li {
+	padding: 12px 16px;
+	list-style: none;
+  }
+  
+  .menu a {
+	text-decoration: none;
+	color: #333;
+  }
+  
+  /* Show menu on hover */
+  .list_bar:hover + .menu,
+  .menu:hover {
+	display: block;
+  }
+  .menu li:hover {
+	width: 75%;
+	margin: auto;
+	border-bottom: 2px solid orange;
+  }
+  .list_bar {
+	font-size: 24px;
+	cursor: pointer;
+	padding: 10px;
+  }
+  /* Body content */
+  .space {
+	margin-top: 50px;
+  }
+h1 {
+	font-size: 2.5rem;
+	margin-bottom: 0.5rem;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.container {
+	max-width: 1000px;
+	margin: 0 auto;
+	padding: 2rem;
+}
+
+.status-container {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+}
+
+.status-card {
+	background-color: white;
+	border-radius: 8px;
+	padding: 2rem;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+	animation: fadeIn 0.5s ease-out both;
+	border-left: 5px solid var(--primary-color);
+}
+
+.status-card h2 {
+	color: var(--primary-color);
+	margin-bottom: 1rem;
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.status-icon {
+	font-size: 1.5rem;
+}
+
+.status-details {
+	margin-top: 1.5rem;
+}
+
+.status-item {
+	margin-bottom: 1rem;
+	padding-left: 1.5rem;
+	border-left: 3px solid var(--light-orange);
+}
+
+.status-item h3 {
+	color: var(--dark-orange);
+	margin-bottom: 0.5rem;
+}
+
+.btn {
+	display: inline-block;
+	background-color: var(--primary-color);
+	color: white;
+	padding: 0.8rem 1.5rem;
+	border-radius: 4px;
+	text-decoration: none;
+	font-weight: bold;
+	margin-top: 1rem;
+	transition: all 0.3s ease;
+	border: none;
+	cursor: pointer;
+}
+
+.btn:hover {
+	background-color: var(--dark-orange);
+	transform: translateY(-2px);
+}
+
+.status-pending {
+	border-left-color: var(--warning-yellow);
+}
+
+.status-pending h2 {
+	color: var(--warning-yellow);
+}
+
+.status-approved {
+	border-left-color: var(--success-green);
+}
+
+.status-approved h2 {
+	color: var(--success-green);
+}
+
+.status-rejected {
+	border-left-color: var(--error-red);
+}
+
+.status-rejected h2 {
+	color: var(--error-red);
+}
+
+.guidelines-section {
+	background-color: white;
+	border-radius: 8px;
+	padding: 2rem;
+	margin-top: 2rem;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+	animation: fadeIn 1s ease-out 0.2s both;
+}
+
+.guidelines-section h2 {
+	color: var(--primary-color);
+	margin-bottom: 1.5rem;
+	border-bottom: 2px solid var(--light-orange);
+	padding-bottom: 0.5rem;
+}
+
+.guideline-item {
+	margin-bottom: 1rem;
+	padding-left: 1.5rem;
+	position: relative;
+}
+
+.guideline-item::before {
+	content: "•";
+	color: var(--primary-color);
+	font-weight: bold;
+	position: absolute;
+	left: 0;
+}
+
+.guideline-item h3 {
+	color: var(--dark-orange);
+	margin-bottom: 0.3rem;
+}
+
+footer {
+	text-align: center;
+	padding: 1.5rem;
+	background-color: var(--dark-orange);
+	color: white;
+	margin-top: 2rem;
+	animation: fadeIn 1s ease-out 0.8s both;
+}
+
+/* Animations */
+@keyframes fadeIn {
+	from { opacity: 0; transform: translateY(10px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+	from {
+		opacity: 0;
+		transform: translateY(-20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+	h1 {
+		font-size: 2rem;
+	}
+	
+	.container {
+		padding: 1rem;
+	}
+	
+	.status-card, .guidelines-section {
+		padding: 1.5rem;
+	}
+}

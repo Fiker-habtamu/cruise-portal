@@ -1,0 +1,161 @@
+/* The all html style */
+* {
+  margin: 0;
+  padding: 0;
+  color: #000;
+}
+/* header style */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 15x;
+  background-color: orange;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  z-index: 1000; /* Ensures header stays above other content */
+}
+header .logo img {
+  max-width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+header nav {
+  margin-top: 10px;
+  margin-right: 20px;
+}
+.navbar {
+  position: relative;
+  display: inline-block;
+}
+
+.menu {
+  display: none; /* Hide by default */
+  position: absolute;
+  right: 20px;
+  background: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.menu li {
+  padding: 12px 16px;
+  list-style: none;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+}
+
+/* Show menu on hover */
+.list_bar:hover + .menu,
+.menu:hover {
+  display: block;
+}
+.menu li:hover {
+  width: 75%;
+  margin: auto;
+  border-bottom: 2px solid orange;
+}
+.list_bar {
+  font-size: 24px;
+  cursor: pointer;
+  padding: 10px;
+}
+
+/* Body content */
+.space{
+  margin-top: 100px;
+}
+.contanier h1 {
+  animation: scaleUp 2s ease-in-out 0s;
+  font-size: 33px;
+  text-align: center;
+  color: black;
+  text-shadow: 2px 2px 4px orange;
+}
+.contanier h5 {
+  margin: 2%;
+  margin-top: 2%;
+  text-shadow: 2px 2px 4px orange;
+}
+.content {
+  width: 90%;
+  margin: auto;
+  margin-top: 10%;
+  padding-bottom: 5%;
+  border-radius: 5%;
+  border-top: 3px solid orange;
+  border-bottom: 3px solid orange;
+}
+
+.content * {
+  margin: 5%;
+}
+.future{
+  width: 90%;
+  margin: auto;
+  margin-top: 5%;
+}
+.future *{
+  margin-top: 3%;
+}
+footer {
+	text-align: center;
+	padding: 1.5rem;
+	background-color: orange;
+	color: white;
+	margin-top: 2rem;
+	animation: fadeIn 1s ease-out 0.8s both;
+}
+.footer_div{
+	margin-top: 10px;
+	display: flex;
+  }
+  footer ul li{
+	list-style: none;
+  }
+@keyframes scaleUp {
+  0% {
+    font-size: 20px;
+  }
+  100% {
+    font-size: 33px;
+  }
+}
+@media screen and (min-width: 780px) {
+  header .logo img {
+    max-width: 100px;
+    height: 100px;
+  }
+  nav i {
+    font-size: 40px;
+  }
+  .space{
+    margin-top: 200px;
+  }
+  .contanier h1{
+    font-size: 50px;
+  }
+  .contanier h5 {
+    margin: 2%;
+    margin-top: 2%;
+    font-size: 15px;
+    text-align: center;
+  }
+  .content {
+    width: 80%;
+    margin-top: 5%;
+    padding-bottom: 2%;
+  }
+  .content * {
+    margin: 2%;
+  }
+  footer *{
+    margin: 0
+  }
+}

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cruise School - Student Results</title>
+	<link rel="stylesheet" href="css/examResult.css">
+	<link
+	rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+<body>
+	    <!-- Header for logo and bar button -->
+        <header>
+            <div class="logo">
+              <a href="home.html"> <img src="./image/cruise_logo.jpg" alt="" /> </a>
+            </div>
+            <nav class="navbar">
+              <div class="list_bar"><i class="fa-solid fa-bars"></i></div>
+              <ul class="menu">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="Admission.html">Admission</a></li>
+                <li><a href="Announcement.html">Announcement</a></li>
+                <li><a href="exam.html">Exam</a></li>
+                <li><a href="examResult.html">Exam Result</a></li>
+                <li><a href="program.html">Program</a></li>
+                <li><a href="calander.html">Calendar</a></li>
+              </ul>
+            </nav>
+          </header>
+
+	  <div class="space"></div>
+    
+    <div class="container">
+        <div class="summary-card">
+            <h2>Summary of Requirements</h2>
+            <div class="summary-item">All students from <strong>Grade 9 to Grade 12</strong> must score at least <strong>50%</strong> in each Natural and Social Science subject to meet the minimum requirements.</div>
+            <div class="summary-item"><strong>Agriculture</strong> has been added to the Natural Sciences category, and <strong>Sociology</strong> and <strong>Civics</strong> have been removed from the Social Sciences category.</div>
+            <div class="summary-item">Students must also meet the SAT minimum score requirements to pass the year.</div>
+            <div class="summary-item">The <strong>overall GPA</strong> for promotion must meet the school's standard (typically a <strong>minimum GPA of 2.0</strong> or higher).</div>
+        </div>
+        
+        <div class="results-container">
+            <!-- Natural Sciences Card -->
+            <div class="results-card" style="animation-delay: 0.2s;">
+                <h2>Natural Sciences (All Grades: 9-12)</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Max Marks</th>
+                            <th>Passing Marks</th>
+                            <th>Grade</th>
+                            <th>Definition</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Chemistry</td>
+                            <td>100</td>
+                            <td>50</td>
+                            <td class="grade-c">C</td>
+                            <td>Ability to understand chemical reactions</td>
+                        </tr>
+                        <tr>
+                            <td>Biology</td>
+                            <td>100</td>
+                            <td>50</td>
+                            <td class="grade-c">C</td>
+                            <td>Ability to grasp biological processes</td>
+                        </tr>
+                        <tr>
+                            <td>Agriculture</td>
+                            <td>100</td>
+                            <td>50</td>
+                            <td class="grade-c">C</td>
+                            <td>Understanding of agricultural practices and concepts</td>
+                        </tr>
+                        <tr>
+                            <td>Computer Science</td>
+                            <td>100</td>
+                            <td>50</td>
+                            <td class="grade-c">C</td>
+                            <td>Basic skills in programming and problem-solving</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Social Sciences Card -->
+            <div class="results-card" style="animation-delay: 0.4s;">
+                <h2>Social Sciences (All Grades: 9-12)</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Max Marks</th>
+                            <th>Passing Marks</th>
+                            <th>Grade</th>
+                            <th>Definition</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mathematics</td>
+                            <td>100</td>
+                            <td>50</td>
+                            <td class="grade-c">C</td>
+                            <td>Basic understanding of mathematical concepts</td>
+                        </tr>
+                        <tr>
+                            <td>English</td>
+                            <td>100</td>
+                            <td>50</td>
+                            <td class="grade-c">C</td>
+                            <td>Basic proficiency in language skills</td>
+                        </tr>
+                        <tr>
+                            <td>Mathematics SAT</td>
+                            <td>800</td>
+                            <td>400</td>
+                            <td class="grade-c">C</td>
+                            <td>SAT math section minimum score</td>
+                        </tr>
+                        <tr>
+                            <td>English SAT</td>
+                            <td>800</td>
+                            <td>400</td>
+                            <td class="grade-c">C</td>
+                            <td>SAT reading & writing section minimum score</td>
+                        </tr>
+                        <tr>
+                            <td>History</td>
+                            <td>100</td>
+                            <td>50</td>
+                            <td class="grade-c">C</td>
+                            <td>Basic understanding of historical events</td>
+                        </tr>
+                        <tr>
+                            <td>Geography</td>
+                            <td>100</td>
+                            <td>50</td>
+                            <td class="grade-c">C</td>
+                            <td>Ability to analyze physical and human geography</td>
+                        </tr>
+                        <tr>
+                            <td>Economics</td>
+                            <td>100</td>
+                            <td>50</td>
+                            <td class="grade-c">C</td>
+                            <td>Understanding of economic principles and systems</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        
+        <!-- Grade Scale -->
+        <div class="results-card" style="animation-delay: 0.6s;">
+            <h2>Grade Categories</h2>
+            <div class="grade-scale">
+                <div class="grade-item" style="background-color: rgba(76, 175, 80, 0.1); color: var(--grade-a); border: 1px solid var(--grade-a);">
+                    A: 90-100%<br>Excellent
+                </div>
+                <div class="grade-item" style="background-color: rgba(139, 195, 74, 0.1); color: var(--grade-b); border: 1px solid var(--grade-b);">
+                    B: 75-89%<br>Good
+                </div>
+                <div class="grade-item" style="background-color: rgba(255, 193, 7, 0.1); color: var(--grade-c); border: 1px solid var(--grade-c);">
+                    C: 50-74%<br>Satisfactory
+                </div>
+                <div class="grade-item" style="background-color: rgba(255, 152, 0, 0.1); color: var(--grade-d); border: 1px solid var(--grade-d);">
+                    D: 35-49%<br>Needs Improvement
+                </div>
+                <div class="grade-item" style="background-color: rgba(244, 67, 54, 0.1); color: var(--grade-f); border: 1px solid var(--grade-f);">
+                    F: Below 35%<br>Fail
+                </div>
+            </div>
+            <p><strong>Minimum Grade Requirement:</strong> A minimum grade of C in all Natural and Social Science subjects is required to pass the academic year.</p>
+        </div>
+        
+        <!-- SAT Requirements -->
+        <div class="results-card" style="animation-delay: 0.8s;">
+            <h2>SAT Requirements</h2>
+            <div class="gpa-display gpa-good">
+                <strong>Mathematics SAT:</strong> Students must score at least 400 out of 800 in the SAT Mathematics section
+            </div>
+            <div class="gpa-display gpa-good" style="margin-top: 1rem;">
+                <strong>English SAT:</strong> Students must score at least 400 out of 800 in the SAT Reading & Writing section
+            </div>
+            <p style="margin-top: 1rem;"><strong>Note:</strong> These scores are required for progression to the next grade level or graduation.</p>
+        </div>
+        
+        <!-- GPA and Overall Performance -->
+        <div class="results-card" style="animation-delay: 1s;">
+            <h2>Overall Performance</h2>
+            <div class="gpa-display gpa-good">
+                Current GPA: <strong>2.8</strong> (Minimum required: 2.0)
+            </div>
+            <div class="gpa-display gpa-good" style="margin-top: 1rem;">
+                SAT Score: <strong>1250</strong> (Minimum required: 1000)
+            </div>
+        </div>
+        
+        <!-- Additional Notes -->
+        <div class="notes-card">
+            <h2>Additional Notes</h2>
+            <div class="summary-item">Students who score below <strong>50%</strong> in any subject will need to attend remedial classes or repeat the subject.</div>
+            <div class="summary-item"><strong>Subject-specific exams</strong> must be taken at the end of each term.</div>
+            <div class="summary-item">Performance reviews and remediation support will be provided for students who do not meet the passing criteria.</div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 Cruise School. All rights reserved.</p>
+        <p>Academic Office: academics@cruiseschool.edu | Phone: +1 (555) 987-6543</p>
+    </footer>
+</body>
+</html>
